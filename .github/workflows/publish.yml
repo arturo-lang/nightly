@@ -104,7 +104,7 @@ jobs:
 
         steps:
             - name: Install Arturo
-              uses: arturo-lang/setup-arturo@legacy-almalinux
+              uses: arturo-lang/setup-arturo@v2
               with: 
                 do: compile
                 token: ${{ secrets.GITHUB_TOKEN }}
