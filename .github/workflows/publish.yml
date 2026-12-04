@@ -76,9 +76,11 @@ jobs:
                     - {os: linux,   arch: amd64,    ui: true}
                     - {os: linux,   arch: amd64,    ui: true,    support: legacy}
                     - {os: linux,   arch: amd64}
+                    - {os: linux,   arch: amd64,                 support: legacy}
                     - {os: linux,   arch: arm64,    ui: true}
                     - {os: linux,   arch: arm64,    ui: true,    support: legacy}
                     - {os: linux,   arch: arm64}
+                    - {os: linux,   arch: arm64,                 support: legacy}
                     - {os: freebsd, arch: amd64,    ui: true}
                     - {os: freebsd, arch: amd64}
                     - {os: freebsd, arch: arm64,    ui: true}
