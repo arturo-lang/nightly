@@ -17,16 +17,16 @@ Visit [Releases](https://github.com/arturo-lang/nightly/releases) to download th
 
 | Platform | Architectures | Build Types |
 |----------|--------------|-------------|
-| **Linux** | amd64, arm64 | full, mini, noui, *legacy |
-| **macOS** | amd64, arm64 | full, mini |
-| **Windows** | amd64, arm64 | full, mini |
-| **FreeBSD** | amd64, arm64 | full, mini |
-| **Web** | js | mini |
+| **Linux** | amd64, arm64 | standard, ui, legacy, ui-legacy |
+| **macOS** | amd64, arm64 | standard, ui |
+| **Windows** | amd64, arm64 | standard, ui |
+| **FreeBSD** | amd64, arm64 | standard, ui |
+| **Web** | js | standard |
 
 > [!TIP]
-> **Legacy** versions are normal (= *full*) versions, only for older systems (e.g. Ubuntu 22.04, that only support WebKit 4.0, older GLIBC versions, etc)
+> **UI** (`-ui`) builds come with everything UI-related too (`webview`, dialogs & clipboard): on Linux & FreeBSD, they need GTK/WebKit
 >
-> **No-UI** (*noui*) versions (Linux only) are full versions minus anything UI-related (`webview`, dialogs & clipboard): no GTK/WebKit needed - ideal for servers, containers & CI
+> **Legacy** (`-legacy`) builds (Linux only) are for older systems: built against an older glibc (2.28) - and, with UI, WebKit 4.0 (e.g. Ubuntu 22.04, Debian 10, RHEL 8)
 
 -----------------------------
 
