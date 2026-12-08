@@ -119,6 +119,7 @@ jobs:
                 artifact_version: ${{ needs.Prepare.outputs.version }}
                 release: 'true'
                 pgo: 'true'
+                freebsd_cache: 'true'
 
     Release:
         runs-on: ubuntu-latest
