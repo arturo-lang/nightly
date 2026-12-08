@@ -96,6 +96,7 @@ jobs:
                     - {os: windows, arch: arm64,    ui: true}
                     - {os: windows, arch: arm64}
                     - {os: web,     arch: js}
+                    - {os: wasi,    arch: wasm32}
  
         defaults:
             run:
@@ -106,7 +107,7 @@ jobs:
 
         steps:
             - name: Install Arturo
-              uses: arturo-lang/setup-arturo@v2
+              uses: arturo-lang/setup-arturo@wasi
               with: 
                 do: compile
                 token: ${{ secrets.GITHUB_TOKEN }}
@@ -114,6 +115,7 @@ jobs:
                 arch: ${{ matrix.arch }}
                 ui: ${{ matrix.ui }}
                 support: ${{ matrix.support }}
+                src: ${{ matrix.os == 'wasi' && 'wasi-build' || '' }}
                 metadata: ${{ needs.Prepare.outputs.version }}
                 create_artifact: 'true'
                 artifact_version: ${{ needs.Prepare.outputs.version }}
