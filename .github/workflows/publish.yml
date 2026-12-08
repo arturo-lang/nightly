@@ -145,6 +145,12 @@ jobs:
                 git archive --format=zip --prefix=arturo-$VERSION/ HEAD > ../assets/arturo-$VERSION-src.zip
                 git archive --format=tar.gz --prefix=arturo-$VERSION/ HEAD > ../assets/arturo-$VERSION-src.tar.gz
   
+            - name: Checksums
+              run: |
+                cd assets
+                sha256sum * > SHA256SUMS
+                cat SHA256SUMS
+
             - name: Debug environment
               run: |
                 ls -laR ./assets
